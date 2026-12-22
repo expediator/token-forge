@@ -1,0 +1,9 @@
+.anchor/
+target/
+node_modules/
+app/node_modules/
+contracts/node_modules/
+contracts/artifacts/
+contracts/cache/
+.env
+*.log
